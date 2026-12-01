@@ -1,0 +1,8 @@
+{
+  "name": "Apex Velocity",
+  "description": "High-speed 3D circuit car racing game with AI rivals, power-slide drifting, nitro boost, and procedural Web Audio engine synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
